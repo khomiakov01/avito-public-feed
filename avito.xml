@@ -1,5 +1,59 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Ads formatVersion="3" target="Avito.ru"><Ad>
+    <Id>msk-factory-sourcing-001</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/a6da89b64c11795577327812238ca8ad0c5e9df7be3e2438e34f39bcf9ce9822.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/34c95a2e646f36e10b8be91bce6d0cd5e9c8c3e9cc6c1cd5c95d8da26e349d17.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/529b1029ccb88b5bc9ea97f04cff4c445f59bceca083f542464f47190243c1de.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/5b0cce36c838803587a47760299e1db96cd91267acb341a597c5b22b2f80bb51.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/7f2bbdcfc2c14687e01e101cf92eba2ee4951bbd85b5952e9cdcb4d6d69046af.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/061fefa5451f9ffc743b6129b2ae51bdccc72e6b609a1a646708a9e4387d192b.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/e87272aade6863ddefd4d532ff4007aff07d3780a927b136823eebbca934952a.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/3462d62e448275ccb0e99a8c0ed34f5243a5b13fb651297ad18e68bac72138cd.png" />
+    </Images>
+    <Category>Предложение услуг</Category>
+    <Price>15000</Price>
+    <Title>Поиск фабрик в Китае для оптовых закупок</Title>
+    <Description>Ищете фабрику в Китае для первой оптовой партии или хотите сменить поставщика?
+
+Подберу производителей по фотографии, ссылке на товар или техническому заданию.
+
+Меня зовут Сергей. Занимаюсь закупками товаров в Китае для российского бизнеса.
+
+Что сделаю для вас
+
+• Найду потенциальных производителей.
+• Проведу переговоры с поставщиками.
+• Сравню цены и условия сотрудничества.
+• Уточню минимальную партию и сроки производства.
+• Запрошу стоимость образцов.
+• Обсужу производство под вашим брендом.
+• Рассчитаю ориентировочную стоимость доставки.
+
+Вы получите сравнительную таблицу предложений и сможете выбрать подходящего производителя.
+
+При необходимости организую выкуп, проверку товара на складе в Гуанчжоу и доставку в Россию.
+
+Условия сотрудничества
+
+• Работаю с ИП и юридическими лицами.
+• Бюджет на закупку от 50 000 ₽.
+• Поиск производителя от 15 000 ₽.
+• Комплексное сопровождение обсуждается индивидуально.
+
+Пришлите в чат Авито фотографию товара, необходимое количество и город доставки.</Description>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <ServiceType>Услуги посредников</ServiceType>
+    <ServiceSubtype>Поставка товаров из-за границы</ServiceSubtype>
+    <Place>
+      <Option>Удалённо</Option>
+    </Place>
+    <Prepayment>Нужна</Prepayment>
+    <WorkWithLegalEntities>Да</WorkWithLegalEntities>
+  </Ad><Ad>
     <Id>msk-parts-sourcing-001</Id>
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
