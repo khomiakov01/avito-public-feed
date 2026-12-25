@@ -145,6 +145,47 @@
     <Prepayment>Нужна</Prepayment>
     <WorkWithLegalEntities>Да</WorkWithLegalEntities>
   </Ad><Ad>
+    <Id>msk-kit-02-016</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Аэрообвес Aston Martin DBX в стиле Mansory</Title>
+    <Price>3070448</Price>
+    <Description>Аэродинамический обвес для Aston Martin DBX в стиле Mansory.
+
+Цена 3 070 448 ₽
+
+Производитель комплекта — Ligao. На фото показан пример установки. Перед заказом сверим состав и исполнение обвеса.
+
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>TS-PO9BK1338</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/bf6b606546719e968f1efbc353c23c51eb2d80c1c369c9d9825aafbcd0ee9bfc.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/894205dbf53f5f210814a5c00db2529f48145cdf79029ebbb46bc8b6c2210c19.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Aston Martin</Make>
+        <Model>DBX</Model>
+        <Generation>I (2019—2026)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
     <Id>msk-kit-02-027</Id>
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
@@ -176,6 +217,52 @@
     <Images>
       <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/9d81d961255d3608f2346c435579c76d0cb81d7a00281a414a50386f50d002d7.jpg" />
     </Images>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-03-031</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Аэрообвес BMW 7 серии в стиле Mansory</Title>
+    <Price>1014093</Price>
+    <Description>Аэродинамический обвес для BMW 7 серии в стиле Mansory.
+
+Цена 1 014 093 ₽
+
+Производитель комплекта — Ligao. На фото показан пример установки. Перед заказом сверим состав и исполнение обвеса.
+
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>BMW-G70-AEROKIT</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/1bc6a781e9a4f234e26f6cb87e0988bbbf59093d8ce1156883d6a80228df1566.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/c4b8a1d1b9eb8153684de2d27c607ae872a74dcaa2c9f9a717f78c21a4478777.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>BMW</Make>
+        <Model>7 серия</Model>
+        <Generation>G70 (2022—2026)</Generation>
+      </CompatibleCar>
+      <CompatibleCar>
+        <Make>BMW</Make>
+        <Model>7 серия</Model>
+        <Generation>G70 рестайлинг (2026—2026)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
     <BodySparePartType>Комплект обвеса</BodySparePartType>
   </Ad><Ad>
     <Id>msk-kit-05-065</Id>
@@ -260,6 +347,40 @@
         <Generation>W463 (2018—2025)</Generation>
       </CompatibleCar>
     </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-06-017</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Обвес Bentley Continental GT в стиле Mansory</Title>
+    <Price>2629130</Price>
+    <Description>Комплект обвеса для Bentley Continental GT в стиле Mansory.
+Материал — сухой карбон.
+
+Цена 2 629 130 ₽
+
+Производитель комплекта — Ligao. На фото показан пример установки. Перед заказом сверим состав и исполнение обвеса.
+
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>BTCTNGTBK-20</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/a1f1f27f1db3ebcb80858011783bb18c3ce717aa40a9bda978c60b31d19a38fa.jpg" />
+    </Images>
     <BodySparePartType>Комплект обвеса</BodySparePartType>
   </Ad><Ad>
     <Id>msk-kit-06-027</Id>
@@ -375,6 +496,182 @@
     </CompatibleCars>
     <BodySparePartType>Комплект обвеса</BodySparePartType>
   </Ad><Ad>
+    <Id>msk-kit-07-263</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Обвес Ferrari Roma в стиле Mansory</Title>
+    <Price>2065745</Price>
+    <Description>Комплект обвеса для Ferrari Roma в стиле Mansory.
+Материал — сухой карбон.
+
+Цена 2 065 745 ₽
+
+Производитель комплекта — Ligao. На фото показан пример установки. Перед заказом сверим состав и исполнение обвеса.
+
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>1x1DRYPCFROMA-MAN-MSY-FBK</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/cceb709aca2cf4a8b4e67917698ffed8853dbdeebabee58bc913bda910c24190.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/729b5941b8c28746e2b50c2ae41d57cd022f778e7ebe4a2da95cab44baf908d5.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Ferrari</Make>
+        <Model>Roma</Model>
+        <Generation>I (2019—2026)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-08-071</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Аэрообвес Lamborghini Revuelto Duke</Title>
+    <Price>2535233</Price>
+    <Description>Аэродинамический обвес для Lamborghini Revuelto. Дизайн Duke.
+
+с подсветкой плавников диффузора — 2 535 233 ₽
+с подсветкой диффузора — 2 816 925 ₽
+
+Производитель комплекта — Ligao. На фото показан пример установки. Перед заказом сверим состав и исполнение обвеса.
+
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>48689535</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/992ca38989c03e01fa4d444eaa954fa05fdaa4e473576f659c2e066e987d49a1.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Revuelto</Model>
+        <Generation>I (2023—2026)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-08-075</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Широкий обвес Lamborghini Urus в стиле Mansory 1</Title>
+    <Price>1877950</Price>
+    <Description>Широкий обвес для Lamborghini Urus 2019–2024 в стиле Mansory 1.
+Материал — сухой карбон с частично видимым плетением.
+
+Цена 1 877 950 ₽
+
+Производитель комплекта — Ligao. На фото показан пример установки. Перед заказом сверим состав и исполнение обвеса.
+
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>6364W0001</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/f4fc2f4b151b90053f7e331afac51c22c1c90549320c7a89e85a525cf5ff98c2.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/2fb2759faf3ca465dc579f929274e66a886530fbee3024b0e84b362d4ec7ffe6.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Urus</Model>
+        <Generation>I рестайлинг (2022—2026)</Generation>
+      </CompatibleCar>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Urus</Model>
+        <Generation>I (2017—2023)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-08-079</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Широкий обвес Lamborghini Urus в стиле Mansory 2</Title>
+    <Price>2441335</Price>
+    <Description>Широкий обвес для Lamborghini Urus 2019–2024 в стиле Mansory 2.
+Материал — сухой карбон с частично видимым плетением.
+
+Цена 2 441 335 ₽
+
+Производитель комплекта — Ligao. На фото показан пример установки. Перед заказом сверим состав и исполнение обвеса.
+
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>6364W4002</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/eb4c4be21708e0cf90a3bd60f9d1d2c5a733ac3be88ce44bb8edf24b9d84dc2c.png" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Urus</Model>
+        <Generation>I рестайлинг (2022—2026)</Generation>
+      </CompatibleCar>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Urus</Model>
+        <Generation>I (2017—2023)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
     <Id>msk-kit-08-090</Id>
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
@@ -463,6 +760,53 @@
         <Make>Lamborghini</Make>
         <Model>Aventador</Model>
         <Generation>I рестайлинг (2016—2026)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-09-033</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Обвес Rolls-Royce Cullinan в стиле Mansory 2025</Title>
+    <Price>2441335</Price>
+    <Description>Комплект обвеса для Rolls-Royce Cullinan 2021–2026 в стиле Mansory 2025.
+
+без рестайлинга — 2 441 335 ₽
+с рестайлингом — 2 816 925 ₽
+
+Производитель комплекта — Ligao. На фото показан пример установки. Перед заказом сверим состав и исполнение обвеса.
+
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>DRYPCF2025Cullinan-MIW-MSY-WBK</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/4abdb230fb7c6432af986cf233475fd16909059bef2976bbd69439c7bef748d0.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/dcc102bd2c92cb0638f84ad808bc4a72cba75cae9dc3668debb77e614323a4b6.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Rolls-Royce</Make>
+        <Model>Cullinan</Model>
+        <Generation>I (2018—2024)</Generation>
+      </CompatibleCar>
+      <CompatibleCar>
+        <Make>Rolls-Royce</Make>
+        <Model>Cullinan</Model>
+        <Generation>I рестайлинг (2024—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Комплект обвеса</BodySparePartType>
