@@ -930,6 +930,40 @@ CF — 1 032 873 ₽
     </CompatibleCars>
     <BodySparePartType>Комплект обвеса</BodySparePartType>
   </Ad><Ad>
+    <Id>msk-kit-10-035</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Обвес Land Rover Defender 90 в стиле Mansory</Title>
+    <Price>2723028</Price>
+    <Description>Комплект обвеса для Land Rover Defender 90 в стиле Mansory Black Edition.
+Товар под заказ. Срок — 6 недель. Стоимость указана без учёта доставки.
+На фото пример исполнения. Уточним состав комплекта перед заказом. Пришлите год выпуска и город доставки.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Mansory</Brand>
+    <OEM>LRD4W0001</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/36c553fcdcbc05dc85884576302380edb634a1cb2c1c18ed1357980e87b8fd45.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/cde91a150e8a9b94d12881fe116d299459981ae005ee6041ff29dac9f43e2890.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Land Rover</Make>
+        <Model>Defender</Model>
+        <Generation>II (2019—2026)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
     <Id>msk-kit-11-020</Id>
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
