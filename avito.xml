@@ -224,6 +224,7 @@
       <CompatibleCar>
         <Make>BMW</Make>
         <Model>i4</Model>
+        <Generation>G26 (2021—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Решетка радиатора</BodySparePartType>
@@ -258,7 +259,8 @@
     <CompatibleCars>
       <CompatibleCar>
         <Make>BMW</Make>
-        <Model>7 серии</Model>
+        <Model>7 серия</Model>
+        <Generation>G70 (2022—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Зеркала</BodySparePartType>
@@ -292,7 +294,8 @@
     <CompatibleCars>
       <CompatibleCar>
         <Make>BMW</Make>
-        <Model>7 серии</Model>
+        <Model>7 серия</Model>
+        <Generation>G70 (2022—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
@@ -327,7 +330,8 @@
     <CompatibleCars>
       <CompatibleCar>
         <Make>BMW</Make>
-        <Model>7 серии</Model>
+        <Model>7 серия</Model>
+        <Generation>G70 (2022—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
@@ -362,7 +366,8 @@
     <CompatibleCars>
       <CompatibleCar>
         <Make>Porsche</Make>
-        <Model>911</Model>
+        <Model>911 Carrera S</Model>
+        <Generation>992 (2018—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
@@ -396,7 +401,8 @@
     <CompatibleCars>
       <CompatibleCar>
         <Make>Porsche</Make>
-        <Model>911</Model>
+        <Model>911 Carrera</Model>
+        <Generation>992 (2018—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Бамперы</BodySparePartType>
@@ -432,7 +438,8 @@
     <CompatibleCars>
       <CompatibleCar>
         <Make>Mercedes-Benz</Make>
-        <Model>G-Класс</Model>
+        <Model>G-класс</Model>
+        <Generation>W465 рестайлинг (2024—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
   </Ad><Ad>
@@ -467,7 +474,8 @@
     <CompatibleCars>
       <CompatibleCar>
         <Make>Mercedes-Benz</Make>
-        <Model>G-Класс</Model>
+        <Model>G-класс</Model>
+        <Generation>W465 рестайлинг (2024—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
@@ -502,7 +510,8 @@
     <CompatibleCars>
       <CompatibleCar>
         <Make>Mercedes-Benz</Make>
-        <Model>G-Класс</Model>
+        <Model>G-класс</Model>
+        <Generation>W465 рестайлинг (2024—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Решетка радиатора</BodySparePartType>
@@ -538,6 +547,12 @@
       <CompatibleCar>
         <Make>Lamborghini</Make>
         <Model>Urus</Model>
+        <Generation>I (2017—2023)</Generation>
+      </CompatibleCar>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Urus</Model>
+        <Generation>I рестайлинг (2022—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
@@ -572,6 +587,12 @@
       <CompatibleCar>
         <Make>Lamborghini</Make>
         <Model>Urus</Model>
+        <Generation>I (2017—2023)</Generation>
+      </CompatibleCar>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Urus</Model>
+        <Generation>I рестайлинг (2022—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
@@ -607,6 +628,12 @@
       <CompatibleCar>
         <Make>Lamborghini</Make>
         <Model>Urus</Model>
+        <Generation>I (2017—2023)</Generation>
+      </CompatibleCar>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Urus</Model>
+        <Generation>I рестайлинг (2022—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Зеркала</BodySparePartType>
@@ -642,6 +669,7 @@
       <CompatibleCar>
         <Make>Land Rover</Make>
         <Model>Range Rover</Model>
+        <Generation>V (2021—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Решетка радиатора</BodySparePartType>
@@ -677,6 +705,7 @@
       <CompatibleCar>
         <Make>Land Rover</Make>
         <Model>Range Rover</Model>
+        <Generation>V (2021—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
@@ -712,6 +741,7 @@
       <CompatibleCar>
         <Make>Land Rover</Make>
         <Model>Defender</Model>
+        <Generation>II (2019—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Зеркала</BodySparePartType>
@@ -747,6 +777,7 @@
       <CompatibleCar>
         <Make>Tesla</Make>
         <Model>Model Y</Model>
+        <Generation>I (2019—2025)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Бамперы</BodySparePartType>
@@ -784,6 +815,7 @@ CF — 71 000 ₽
       <CompatibleCar>
         <Make>Zeekr</Make>
         <Model>9X</Model>
+        <Generation>I (2025—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Бамперы</BodySparePartType>
@@ -819,6 +851,7 @@ CF — 35 500 ₽
       <CompatibleCar>
         <Make>Zeekr</Make>
         <Model>9X</Model>
+        <Generation>I (2025—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
@@ -856,6 +889,7 @@ CF — 25 560 ₽
       <CompatibleCar>
         <Make>Zeekr</Make>
         <Model>9X</Model>
+        <Generation>I (2025—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
@@ -893,6 +927,7 @@ CF — 39 760 ₽
       <CompatibleCar>
         <Make>Zeekr</Make>
         <Model>9X</Model>
+        <Generation>I (2025—2026)</Generation>
       </CompatibleCar>
     </CompatibleCars>
     <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
