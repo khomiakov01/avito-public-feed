@@ -192,4 +192,708 @@
     <Place><Option>Удалённо</Option></Place>
     <Prepayment>Нужна</Prepayment>
     <WorkWithLegalEntities>Да</WorkWithLegalEntities>
+  </Ad><Ad>
+    <Id>msk-tuning-03-004</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Рамка решётки радиатора BMW i4 AMANS карбон</Title>
+    <Price>21300</Price>
+    <Description>Рамка решётки радиатора для BMW i4. Дизайн AMANS.
+Материал — сухой карбон.
+
+Цена 21 300 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото места установки. Проверю совместимость перед заказом. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/e34ef379ecc6543ec9f0b1286e73e863c1a2d4be83948f7e8e4cf6125969b0ce.png" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>BMW</Make>
+        <Model>i4</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Решётки радиатора</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-03-025</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Накладки на зеркала BMW 7 серии MSY карбон</Title>
+    <Price>42600</Price>
+    <Description>Накладки на зеркала для BMW 7 серии. Дизайн MSY.
+Материал — сухой карбон.
+
+Цена 42 600 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото штатных зеркал. Проверю совместимость перед заказом. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/92222641ed48c21606dc80e95e75f2ee6320b2a67bfab87fd3e7021735e2dc0e.png" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>BMW</Make>
+        <Model>7 серии</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Зеркала</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-03-027</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Спойлер на крышу BMW 7 серии MSY карбон</Title>
+    <Price>42600</Price>
+    <Description>Верхний спойлер MSY из сухого карбона для BMW 7 серии. Устанавливается над задним стеклом.
+
+Цена 42 600 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито код кузова, год выпуска и фото верхней кромки заднего стекла. Проверю совместимость. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/7fe065278e30291bf341fe6b43ccddc50cfeb682edb6dd0567f9898463b1ab95.png" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>BMW</Make>
+        <Model>7 серии</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Спойлеры</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-03-028</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Спойлер BMW 7 серии MSY карбон</Title>
+    <Price>42600</Price>
+    <Description>Спойлер для BMW 7 серии. Дизайн MSY.
+Материал — сухой карбон.
+
+Цена 42 600 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото автомобиля сзади. Проверю совместимость перед заказом. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/e1e17f604c23738ca1efb3bd28be623c5046fbba3cb40b5f433c03f45275d848.png" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>BMW</Make>
+        <Model>7 серии</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Спойлеры</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-04-035</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Спойлер Porsche 911 992 S AMANS карбон</Title>
+    <Price>28400</Price>
+    <Description>Спойлер для Porsche 911 992 S. Дизайн AMANS.
+Материал — сухой карбон.
+
+Цена 28 400 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото автомобиля сзади. Проверю совместимость перед заказом. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/f620015907f0cee17c8b43248618e516e37c2a56adad855edd196e072c17e6b2.png" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Porsche</Make>
+        <Model>911</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Спойлеры</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-04-055</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Задний диффузор Porsche 911 992.1 карбон</Title>
+    <Price>71000</Price>
+    <Description>Задний диффузор из сухого карбона для Porsche 911 поколения 992.1 в штатном стиле. При подборе важны версия бампера и расположение насадок выхлопа.
+
+Цена 71 000 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито версию автомобиля, год выпуска и фото заднего бампера с выхлопом. Проверю совместимость. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/125ce564329a405bc3de3ee687501d9e25e7c06e728322b222c5a7a7143b2559.png" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Porsche</Make>
+        <Model>911</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Бамперы</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-05-049</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Насадки на выхлоп Mercedes G W464/W465 M</Title>
+    <Price>71000</Price>
+    <Description>Насадки на выхлоп для Mercedes G W464/W465. Исполнение в стиле M.
+Материал — нержавеющая сталь.
+Устанавливается вместо штатной детали.
+
+Цена 71 000 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото места установки. Проверю совместимость перед заказом. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Топливная и выхлопная системы</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/e9aa98cc5c35755c344d1046f9ec4ffaaad6bf39f26868379407bea761afe735.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Mercedes-Benz</Make>
+        <Model>G-Класс</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+  </Ad><Ad>
+    <Id>msk-tuning-05-051</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Рамки поворотников Mercedes G W464/W465 карбон</Title>
+    <Price>14200</Price>
+    <Description>Рамки указателей поворота для Mercedes G W464/W465. Исполнение в стиле M.
+Материал — сухой карбон.
+Монтаж на клеевую основу.
+
+Цена 14 200 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото места установки. Проверю совместимость перед заказом. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/68188bf8e2bd1cb4ee5bbadbbab6523bf1063e94d79d5b4a9847100756e0a294.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Mercedes-Benz</Make>
+        <Model>G-Класс</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Накладки</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-05-058</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Решётка и рамки фар Mercedes G W464/W465 G800</Title>
+    <Price>92300</Price>
+    <Description>Решётка радиатора и рамки фар для Mercedes G W464/W465. Дизайн G800.
+Материал — сухой карбон и полипропилен.
+
+Цена 92 300 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото места установки. Проверю совместимость перед заказом. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/fbfb9e2b13c156f1121c6abff740933afcf202190a9e61373a89b839ec41cb5b.png" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Mercedes-Benz</Make>
+        <Model>G-Класс</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Решётки радиатора</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-08-081</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Спойлер Lamborghini Urus 2019–2024 MSY 2 карбон</Title>
+    <Price>56800</Price>
+    <Description>Спойлер для Lamborghini Urus 2019–2024. Дизайн MSY 2.
+Материал — сухой карбон.
+
+Цена 56 800 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото автомобиля сзади. Проверю совместимость перед заказом. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/3abe362ce7f86bd481ae5df7c6694e79ace2748c8091f1061324b5065afaff5a.png" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Urus</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Спойлеры</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-08-082</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Спойлер на крышу Lamborghini Urus MSY 2 карбон</Title>
+    <Price>71000</Price>
+    <Description>Верхний спойлер из сухого карбона для Lamborghini Urus 2019–2024. Исполнение MSY второго поколения. Деталь для задней части крыши.
+
+Цена 71 000 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, версию Urus и фото штатного спойлера. Проверю совместимость. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/51e195f68e7cb0d73267c2bce71452aff348f08c015959750465236e7816f508.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Urus</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Спойлеры</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-08-086</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Накладки на зеркала Lamborghini Urus MSY 2 карбон</Title>
+    <Price>35500</Price>
+    <Description>Накладки на зеркала для Lamborghini Urus 2019–2024. Дизайн MSY 2.
+Материал — сухой карбон.
+
+Цена 35 500 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото штатных зеркал. Проверю совместимость перед заказом. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/ea26a2ad741744ac4d7f5a357e34cdf4f4ad437bd7d62e9bee7404e48de482b2.png" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Urus</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Зеркала</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-10-007</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Решётка радиатора Range Rover 2021–2024 MSY карбон</Title>
+    <Price>99400</Price>
+    <Description>Решётка радиатора для Range Rover 2021–2024. Дизайн MSY.
+Материал — сухой карбон.
+
+Цена 99 400 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото места установки. Проверю совместимость перед заказом. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/b2c1c260c6fc506e7885e2bee3e4065460f4a90a75f71e82ff01862ec3221116.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Land Rover</Make>
+        <Model>Range Rover</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Решётки радиатора</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-10-013</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Малый спойлер Range Rover 2021–2024 MSY карбон</Title>
+    <Price>42600</Price>
+    <Description>Малый спойлер для Range Rover 2021–2024. Дизайн MSY.
+Материал — сухой карбон.
+
+Цена 42 600 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото места установки. Проверю совместимость перед заказом. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/147198e41d60a01c8cda9744ee28bd59aa8648328f2845aec562f9f6ee7a6139.png" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Land Rover</Make>
+        <Model>Range Rover</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Спойлеры</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-10-021</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Накладки на зеркала Defender 110 MSY карбон</Title>
+    <Price>49700</Price>
+    <Description>Накладки на зеркала для Land Rover Defender 110. Дизайн MSY.
+Материал — сухой карбон.
+
+Цена 49 700 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото штатных зеркал. Проверю совместимость перед заказом. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/c5153fbf00eff60679e1d22e2b0e04bf3d642e9f48151ea7607550d216642ab0.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Land Rover</Make>
+        <Model>Defender</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Зеркала</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-14-014</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Передняя губа Tesla Model Y 2020 карбон</Title>
+    <Price>63900</Price>
+    <Description>Передняя губа для Tesla Model Y 2020.
+Материал — сухой карбон.
+
+Цена 63 900 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото места установки. Проверю совместимость перед заказом. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/36c2923e85a1dbd50d4d6e13448ee6f03801b06145e88d659420b2089fbb751a.png" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Tesla</Make>
+        <Model>Model Y</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Бамперы</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-15-003</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Передняя губа Zeekr 9X AMANS Widebody</Title>
+    <Price>71000</Price>
+    <Description>Передняя губа для Zeekr 9X. Дизайн AMANS Widebody.
+Перед заказом проверю, подходит ли деталь к вашему кузову или нужен обвес Widebody.
+
+Варианты и цены
+CF — 71 000 ₽
+сухой карбон — 106 500 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото места установки. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/c1772183835ab5e3a9654444cd5010bf2dce8f58674d8b96c8a8c7f97e62b155.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Zeekr</Make>
+        <Model>9X</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Бамперы</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-15-007</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Верхний спойлер Zeekr 9X AMANS Widebody</Title>
+    <Price>35500</Price>
+    <Description>Верхний спойлер для Zeekr 9X в стиле AMANS Widebody. На фото показаны две боковые секции. Перед заказом уточню состав комплекта и возможность установки на штатный кузов.
+
+CF — 35 500 ₽
+сухой карбон — 49 700 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска и фото задней части крыши. Проверю совместимость. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/055c740448a17cea19830700912d669530c34c6e2bd141b3444c575d7030a42a.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Zeekr</Make>
+        <Model>9X</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Спойлеры</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-15-008</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Спойлер Zeekr 9X AMANS Widebody</Title>
+    <Price>25560</Price>
+    <Description>Спойлер для Zeekr 9X. Дизайн AMANS Widebody.
+Перед заказом проверю, подходит ли деталь к вашему кузову или нужен обвес Widebody.
+
+Варианты и цены
+CF — 25 560 ₽
+сухой карбон — 42 600 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото автомобиля сзади. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/afdff9d769a879191dfe49d58a187ffdde99c3f4992aa2b40bdfd47b8ff648a4.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Zeekr</Make>
+        <Model>9X</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Спойлеры</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-tuning-15-010</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Накладки на капот Zeekr 9X AMANS Widebody</Title>
+    <Price>39760</Price>
+    <Description>Накладки на капот для Zeekr 9X. Дизайн AMANS Widebody.
+Перед заказом проверю, подходит ли деталь к вашему кузову или нужен обвес Widebody.
+
+Варианты и цены
+CF — 39 760 ₽
+сухой карбон — 53 960 ₽.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите в чат Авито год выпуска, комплектацию и фото места установки. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/f4a6882b0c5045bf6adb41890ab216f521d1955664f964926945fd8236de81d4.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Zeekr</Make>
+        <Model>9X</Model>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Накладки</BodySparePartType>
   </Ad></Ads>
