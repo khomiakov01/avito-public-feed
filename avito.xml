@@ -145,6 +145,581 @@
     <Prepayment>Нужна</Prepayment>
     <WorkWithLegalEntities>Да</WorkWithLegalEntities>
   </Ad><Ad>
+    <Id>msk-kit-02-027</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Комплект обвеса Aston Martin Vantage V12 карбон</Title>
+    <Price>3004720</Price>
+    <Description>Комплект обвеса для Aston Martin Vantage. Дизайн V12.
+Материал — сухой карбон с частично видимым плетением.
+
+Цена 3 004 720 ₽
+
+Производитель — Ligao. Тюнинговый комплект.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>AMV8V12-WK-DC</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/9d81d961255d3608f2346c435579c76d0cb81d7a00281a414a50386f50d002d7.jpg" />
+    </Images>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-05-065</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Комплект обвеса Mercedes G W464/W465 G800 карбон</Title>
+    <Price>1690155</Price>
+    <Description>Комплект обвеса для Mercedes G W464/W465. Дизайн G800.
+Материал — сухой карбон.
+
+Цена 1 690 155 ₽
+
+Производитель — Ligao. Тюнинговый комплект.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>2i8-65i</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/3e5f48d69d24a2e8bef6021b1ec8fe67f9a4ffd55c89a2027ec8706fd41f6429.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Mercedes-Benz</Make>
+        <Model>G-класс</Model>
+        <Generation>W465 рестайлинг (2024—2026)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-05-078</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Комплект обвеса Mercedes G 2019–2025 MSY P920</Title>
+    <Price>2816925</Price>
+    <Description>Комплект обвеса для Mercedes G 2019–2025. Дизайн MSY P920.
+
+Цена 2 816 925 ₽
+
+Производитель — Ligao. Тюнинговый комплект.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>VM-MSC-DCF-0007</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/0f8419874f9963c43e5bd62b2bce49eeef4aadcdece5c7145d69e42049090a63.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Mercedes-Benz</Make>
+        <Model>G-класс</Model>
+        <Generation>W465 рестайлинг (2024—2026)</Generation>
+      </CompatibleCar>
+      <CompatibleCar>
+        <Make>Mercedes-Benz</Make>
+        <Model>G-класс</Model>
+        <Generation>W463 (2018—2025)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-06-027</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Комплект обвеса Bentley Bentayga 2021–2024 MSY</Title>
+    <Price>2591571</Price>
+    <Description>Комплект обвеса для Bentley Bentayga 2021–2024. Дизайн MSY.
+Материал — сухой карбон.
+
+Цена 2 591 571 ₽
+
+Производитель — Ligao. Тюнинговый комплект.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>Bentayga-MIW-MSY-WBK</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/6aaa2f32f9e3eb29e25676729ff22cafff2504f64580031e9c630c708dec9171.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Bentley</Make>
+        <Model>Bentayga</Model>
+        <Generation>I рестайлинг (2020—2026)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-07-171</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Обвес Ferrari SF90 Spider в стиле XX</Title>
+    <Price>4694875</Price>
+    <Description>Комплект обвеса для Ferrari SF90 Spider. Дизайн SF90 XX.
+Материал — сухой карбон с частично видимым плетением.
+
+Цена 4 694 875 ₽
+
+Производитель — Ligao. Тюнинговый комплект.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>RT-4D2BFD40</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/6f36f5bff5d972d7612abdccec53895de9c038ec4356b95c069de4502f7bc044.jpg" />
+    </Images>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-07-250</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Аэрообвес Ferrari Roma N карбон</Title>
+    <Price>1971848</Price>
+    <Description>Аэродинамический обвес для Ferrari Roma. Дизайн N.
+Материал — сухой карбон.
+
+Цена 1 971 848 ₽
+
+Производитель — Ligao. Тюнинговый комплект.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>VA-FE-ROM-KIT-001</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/25942f5a4d18818a977c710d7fb343f75d29db06cde3fa018621fc24b9555291.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Ferrari</Make>
+        <Model>Roma</Model>
+        <Generation>I (2019—2026)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-08-090</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Широкий обвес Lamborghini Urus 2019–2024 MSY 3</Title>
+    <Price>3004720</Price>
+    <Description>Широкий обвес для Lamborghini Urus 2019–2024. Дизайн MSY 3.
+Для версии без фаркопа.
+Материал — сухой карбон с частично видимым плетением.
+
+Цена 3 004 720 ₽
+
+Производитель — Ligao. Тюнинговый комплект.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>6364W4003</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/2dbd47da57d4858edc414fff579c552c99b6abfb9a7ab431a4bec87da622948f.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Urus</Model>
+        <Generation>I рестайлинг (2022—2026)</Generation>
+      </CompatibleCar>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Urus</Model>
+        <Generation>I (2017—2023)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-08-105</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Обвес Lamborghini Aventador SVJ купе и родстер</Title>
+    <Price>2159643</Price>
+    <Description>Обвес без дверных панелей и выхлопа для Lamborghini LP700/720/750. Дизайн SVJ.
+Материал — сухой карбон с частично видимым плетением.
+
+Купе — 2 159 643 ₽
+Родстер — 2 347 438 ₽
+
+Производитель — Ligao. Тюнинговый комплект.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>DRYPCFLP700SVJOD-FULLKIT</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/7c0088ab526e830679dfe6b36b3a58856e3bf42c04e2f141d78d543b8aed3cb1.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Aventador</Model>
+        <Generation>I (2011—2017)</Generation>
+      </CompatibleCar>
+      <CompatibleCar>
+        <Make>Lamborghini</Make>
+        <Model>Aventador</Model>
+        <Generation>I рестайлинг (2016—2026)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-09-043</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Комплект обвеса Rolls-Royce Cullinan 2019–2024 UB</Title>
+    <Price>1032873</Price>
+    <Description>Комплект обвеса для Rolls-Royce Cullinan 2019–2024. Дизайн UB.
+
+CF — 1 032 873 ₽
+сухой карбон — 1 784 053 ₽
+
+Производитель — Ligao. Тюнинговый комплект.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>050-0056</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/d1490a5716d7cf53eed671cca65b5a84151010355a803de6d344b5741b136917.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Rolls-Royce</Make>
+        <Model>Cullinan</Model>
+        <Generation>I (2018—2024)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-09-055</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Комплект обвеса Rolls-Royce Ghost 2021–2024 MSY</Title>
+    <Price>2591571</Price>
+    <Description>Комплект обвеса для Rolls-Royce Ghost 2021–2024. Дизайн MSY.
+
+Цена 2 591 571 ₽
+
+Производитель — Ligao. Тюнинговый комплект.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>MED02364</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/20dc08095b34fd0c1c16f354b0fffc3f5ce49ce4f245c66fe53b596c388c8f3d.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Rolls-Royce</Make>
+        <Model>Ghost</Model>
+        <Generation>II (2020—2026)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-10-034</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Полный обвес Land Rover Defender 110 MSY карбон</Title>
+    <Price>2816925</Price>
+    <Description>Полный обвес для Land Rover Defender 110. Дизайн MSY.
+Материал — сухой карбон.
+
+Цена 2 816 925 ₽
+
+Производитель — Ligao. Тюнинговый комплект.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>LRD4W0110</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/c1ee93e4381c2e82b0cb7ec6a1ccabe076be5e315a33cad6207fe72480bea151.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Land Rover</Make>
+        <Model>Defender</Model>
+        <Generation>II (2019—2026)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-11-020</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Аэрообвес Lotus Emira V карбон</Title>
+    <Price>1352124</Price>
+    <Description>Аэродинамический обвес для Lotus Emira. Дизайн V.
+Материал — сухой карбон.
+
+Цена 1 352 124 ₽
+
+Производитель — Ligao. Тюнинговый комплект.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>AP01LCF</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/df2a89d57e7ffbd782dfa1b7fd912156d313e12a38192635bd891f30c747a19c.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>Lotus</Make>
+        <Model>Emira</Model>
+        <Generation>I (2021—2026)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-13-049</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Комплект обвеса McLaren 720S 765LT карбон</Title>
+    <Price>1877950</Price>
+    <Description>Комплект обвеса для McLaren 720S. Дизайн 765LT.
+В комплект входят передний бампер, капот, боковые юбки, крылья, подкрылки, спойлер, задний бампер, задний диффузор, выхлопная система.
+Кузовные детали из сухого карбона, выхлоп из нержавеющей стали.
+
+Цена 1 877 950 ₽
+
+Производитель — Ligao. Тюнинговый комплект.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>MED147</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/009ae6741e59e7e347d7c6befe0e17f0a5e6b763542f8fb484daf34d41ec1676.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/b1aeabc82b419d5c83173124aba7b5a90e6618bf4523d9c474bc5b179a22b92c.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/a3e1e03ac64e5ca8fd111101f20bb16209c530b3e5669f1544d11cfaf15f629e.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/6f8e96d5208be013c608de80e53ef76b18c1dde102c358b470e92bf403a98a38.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/d6ced9b0fb9303546523047c0f86b089318916f2784fd68bf7ca7604cb9f25bd.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/e7fb4061fd57ac40ff20ff991bf9681ceab72011e9549c46449531a8845c7452.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/b4be387e2b28edcf8b3f4839fd7c87c3ce099f7e0648709134e89c0f6abfcd11.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/bf33991d2b9ad928a20bf19b0ddc2ae3a77a640e95581684aed1815db3068359.jpg" />
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/36c3a7f67f5080a552b9da0dfba90453dfd090e8d46af9395339546376453ad5.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>McLaren</Make>
+        <Model>720S</Model>
+        <Generation>I (2017—2026)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
+    <Id>msk-kit-13-061</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ManagerName>Сергей</ManagerName>
+    <Address>Москва, проезд Воскресенские Ворота</Address>
+    <Category>Запчасти и аксессуары</Category>
+    <Title>Комплект обвеса McLaren 12C/625C/650S 675LT карбон</Title>
+    <Price>3004720</Price>
+    <Description>Комплект обвеса для McLaren 12C/625C/650S. Дизайн 675LT.
+Материал — сухой карбон с частично видимым плетением.
+
+Цена 3 004 720 ₽
+
+Производитель — Ligao. Тюнинговый комплект.
+Товар под заказ. Срок — 6 недель.
+Стоимость указана без учёта доставки.
+
+Пришлите год выпуска, комплектацию и фото автомобиля спереди и сзади. Проверю совместимость и уточню состав комплекта. Для расчёта доставки укажите город.</Description>
+    <GoodsType>Запчасти</GoodsType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Для автомобилей</ProductType>
+    <SparePartType>Кузов</SparePartType>
+    <Condition>Новое</Condition>
+    <Originality>Аналог</Originality>
+    <Brand>Ligao</Brand>
+    <OEM>AR-K1-650SFK-675LT-F</OEM>
+    <Availability>Под заказ</Availability>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/khomiakov01/avito-public-feed/main/photos/35e4f133f001d8f7ca7296da482043796b7a0a75128ccdaaa41b86b7ab064afc.jpg" />
+    </Images>
+    <CompatibleCars>
+      <CompatibleCar>
+        <Make>McLaren</Make>
+        <Model>650S</Model>
+        <Generation>I (2014—2017)</Generation>
+      </CompatibleCar>
+      <CompatibleCar>
+        <Make>McLaren</Make>
+        <Model>MP4-12C</Model>
+        <Generation>I (2011—2014)</Generation>
+      </CompatibleCar>
+    </CompatibleCars>
+    <BodySparePartType>Комплект обвеса</BodySparePartType>
+  </Ad><Ad>
     <Id>msk-parts-sourcing-001</Id>
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
