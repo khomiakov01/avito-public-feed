@@ -226,7 +226,7 @@
         <Model>i4</Model>
       </CompatibleCar>
     </CompatibleCars>
-    <BodySparePartType>Решётки радиатора</BodySparePartType>
+    <BodySparePartType>Решетка радиатора</BodySparePartType>
   </Ad><Ad>
     <Id>msk-tuning-03-025</Id>
     <ListingFee>Package</ListingFee>
@@ -295,7 +295,7 @@
         <Model>7 серии</Model>
       </CompatibleCar>
     </CompatibleCars>
-    <BodySparePartType>Спойлеры</BodySparePartType>
+    <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
   </Ad><Ad>
     <Id>msk-tuning-03-028</Id>
     <ListingFee>Package</ListingFee>
@@ -330,7 +330,7 @@
         <Model>7 серии</Model>
       </CompatibleCar>
     </CompatibleCars>
-    <BodySparePartType>Спойлеры</BodySparePartType>
+    <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
   </Ad><Ad>
     <Id>msk-tuning-04-035</Id>
     <ListingFee>Package</ListingFee>
@@ -365,7 +365,7 @@
         <Model>911</Model>
       </CompatibleCar>
     </CompatibleCars>
-    <BodySparePartType>Спойлеры</BodySparePartType>
+    <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
   </Ad><Ad>
     <Id>msk-tuning-04-055</Id>
     <ListingFee>Package</ListingFee>
@@ -470,7 +470,7 @@
         <Model>G-Класс</Model>
       </CompatibleCar>
     </CompatibleCars>
-    <BodySparePartType>Накладки</BodySparePartType>
+    <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
   </Ad><Ad>
     <Id>msk-tuning-05-058</Id>
     <ListingFee>Package</ListingFee>
@@ -505,7 +505,7 @@
         <Model>G-Класс</Model>
       </CompatibleCar>
     </CompatibleCars>
-    <BodySparePartType>Решётки радиатора</BodySparePartType>
+    <BodySparePartType>Решетка радиатора</BodySparePartType>
   </Ad><Ad>
     <Id>msk-tuning-08-081</Id>
     <ListingFee>Package</ListingFee>
@@ -540,7 +540,7 @@
         <Model>Urus</Model>
       </CompatibleCar>
     </CompatibleCars>
-    <BodySparePartType>Спойлеры</BodySparePartType>
+    <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
   </Ad><Ad>
     <Id>msk-tuning-08-082</Id>
     <ListingFee>Package</ListingFee>
@@ -574,7 +574,7 @@
         <Model>Urus</Model>
       </CompatibleCar>
     </CompatibleCars>
-    <BodySparePartType>Спойлеры</BodySparePartType>
+    <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
   </Ad><Ad>
     <Id>msk-tuning-08-086</Id>
     <ListingFee>Package</ListingFee>
@@ -644,7 +644,7 @@
         <Model>Range Rover</Model>
       </CompatibleCar>
     </CompatibleCars>
-    <BodySparePartType>Решётки радиатора</BodySparePartType>
+    <BodySparePartType>Решетка радиатора</BodySparePartType>
   </Ad><Ad>
     <Id>msk-tuning-10-013</Id>
     <ListingFee>Package</ListingFee>
@@ -679,7 +679,7 @@
         <Model>Range Rover</Model>
       </CompatibleCar>
     </CompatibleCars>
-    <BodySparePartType>Спойлеры</BodySparePartType>
+    <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
   </Ad><Ad>
     <Id>msk-tuning-10-021</Id>
     <ListingFee>Package</ListingFee>
@@ -821,7 +821,7 @@ CF — 35 500 ₽
         <Model>9X</Model>
       </CompatibleCar>
     </CompatibleCars>
-    <BodySparePartType>Спойлеры</BodySparePartType>
+    <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
   </Ad><Ad>
     <Id>msk-tuning-15-008</Id>
     <ListingFee>Package</ListingFee>
@@ -858,7 +858,7 @@ CF — 25 560 ₽
         <Model>9X</Model>
       </CompatibleCar>
     </CompatibleCars>
-    <BodySparePartType>Спойлеры</BodySparePartType>
+    <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
   </Ad><Ad>
     <Id>msk-tuning-15-010</Id>
     <ListingFee>Package</ListingFee>
@@ -895,5 +895,5 @@ CF — 39 760 ₽
         <Model>9X</Model>
       </CompatibleCar>
     </CompatibleCars>
-    <BodySparePartType>Накладки</BodySparePartType>
+    <BodySparePartType>Молдинги, накладки, спойлеры</BodySparePartType>
   </Ad></Ads>
